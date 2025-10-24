@@ -1,0 +1,33 @@
+{
+  "name": "decentralized-land-registry",
+  "version": "1.0.0",
+  "description": "Blockchain-based Land Registration and Property Transfer System",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network polygonMumbai",
+    "node": "hardhat node",
+    "backend": "cd backend && node server.js",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "blockchain",
+    "land-registry",
+    "ethereum",
+    "polygon",
+    "smart-contracts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  }
+}

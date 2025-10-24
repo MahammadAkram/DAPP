@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1761242942418",
+    "name": "Akram 0",
+    "email": "akram0@gmail.com",
+    "walletAddress": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "createdAt": "2025-10-23T18:09:02.418Z",
+    "role": "registrar"
+  },
+  {
+    "id": "1761243599417",
+    "name": "akram 1",
+    "email": "akram1@gmail.com",
+    "walletAddress": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "createdAt": "2025-10-23T18:19:59.417Z",
+    "role": "registrar"
+  }
+]
